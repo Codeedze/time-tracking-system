@@ -8,7 +8,7 @@ A Java Swing desktop application for tracking employee work hours, built for the
 |---|---|
 | Kshitiz Shukla | 25SCSE1011077 |
 | Siddhansh Dubey | 25SCSE1010932 |
-| Ali Hassan | 25SCSE1011099 |
+| Muhammad Hanjila | 25SCSE1011137 |
 | Ansh Sharma | 25SCSE1010980 |
 
 **Course:** 3rd Semester SCSE — 2029 Passout  
