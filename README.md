@@ -199,3 +199,44 @@ Additional employee accounts can be created through **Admin → Users**.
 - Database operations use `PreparedStatement` to help protect against SQL injection.
 - Transactions use `setAutoCommit(false)` with explicit `commit()` and `rollback()`.
 - `AutoSaveThread` runs as a daemon and shuts down with the application.
+
+
+
+---
+
+# 🚀 Review 2: Web Application (Servlets + JSP)
+
+This project has been extended into a Full-Stack Web Application using Java Servlets, JSP, and HTML/CSS. The original Review 1 Desktop GUI is still included in the `src/gui` package.
+
+## Web Setup Instructions
+
+### 1. Prerequisites
+- **Java JDK 17+** 
+- **Apache Tomcat 9**
+- **Laragon** (or XAMPP) for MariaDB
+- **VS Code** or IntelliJ
+
+### 2. Database Setup
+The database is the same as Review 1. If you haven't already, run the SQL script provided above to create `time_tracking_db` and the initial Admin user.
+
+### 3. Compile the Web Code
+Compile all Java files (including the `src/servlets` and `src/filters` folders) into your `bin` folder. 
+
+### 4. Deploy to Tomcat
+1. Copy the `WebContent` folder into Tomcat's `webapps` directory. Rename it to `timetracking`.
+2. Copy all compiled `.class` files from `bin` into `timetracking/WEB-INF/classes`.
+3. *Note:* The required JAR files (`mariadb-java-client`, `jfreechart`, `jcommon`, `servlet-api`) are already included in `WEB-INF/lib`.
+
+### 5. Run the Web App
+1. Start Tomcat (`startup.bat`).
+2. Go to: `http://localhost:8080/timetracking/login.jsp`
+
+## Web Features
+- **Servlet Implementation:** Login, Logout, Session Management, Dashboard routing.
+- **Web GUI:** Responsive login and dashboard pages using HTML/CSS.
+- **Web CRUD:** Add/View Users via the Web UI.
+- **Web Reports:** Server-side JFreeChart image generation.
+
+**Login Credentials:**
+- Admin: `admin@tts.com` / `admin123`
+- Employee: `john@tts.com` / `pass123`
